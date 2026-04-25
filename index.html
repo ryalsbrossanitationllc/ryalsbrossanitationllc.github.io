@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ryals Brothers Sanitation LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Open Sans", Arial, sans-serif;
+        background: #f4f6f5;
+        color: #2d2d2d;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        max-width: 480px;
+        margin: 0 auto;
+        background: #ffffff;
+        min-height: 100vh;
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+      }
+
+      /* Hero / Logo Section */
+      .hero {
+        background: linear-gradient(135deg, #0b6e2f 0%, #0a5c28 60%, #074a1f 100%);
+        padding: 32px 24px 28px;
+        text-align: center;
+      }
+
+      .logo-img {
+        width: 100%;
+        max-width: 340px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+      }
+
+      /* Tagline Banner */
+      .tagline {
+        background: #074a1f;
+        padding: 14px 24px;
+        text-align: center;
+      }
+
+      .tagline p {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+      }
+
+      .tagline .highlight {
+        color: #7ddf64;
+      }
+
+      /* Services Badges */
+      .services {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        padding: 20px 24px;
+        flex-wrap: wrap;
+      }
+
+      .badge {
+        background: #e8f5e9;
+        color: #0b6e2f;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        padding: 8px 18px;
+        border-radius: 20px;
+        border: 2px solid #c8e6c9;
+        white-space: nowrap;
+      }
+
+      /* Actions */
+      .actions {
+        padding: 4px 24px 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 20px;
+        border-radius: 12px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        text-decoration: none;
+        transition:
+          transform 0.15s ease,
+          box-shadow 0.15s ease;
+        cursor: pointer;
+        border: none;
+      }
+
+      .btn:active {
+        transform: scale(0.97);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #0b6e2f, #0a5c28);
+        color: #ffffff;
+        box-shadow: 0 4px 14px rgba(11, 110, 47, 0.35);
+      }
+
+      .btn-primary:active {
+        box-shadow: 0 2px 8px rgba(11, 110, 47, 0.25);
+      }
+
+      .btn-outline {
+        background: #ffffff;
+        color: #0b6e2f;
+        border: 2px solid #0b6e2f;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      }
+
+      .btn-outline:active {
+        background: #f0faf3;
+      }
+
+      .btn-icon {
+        font-size: 20px;
+        line-height: 1;
+      }
+
+      /* Contact Info Card */
+      .info-card {
+        margin: 0 24px 20px;
+        background: #fafcfb;
+        border: 1px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 20px;
+      }
+
+      .info-card h2 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: #0b6e2f;
+        margin-bottom: 14px;
+      }
+
+      .info-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 8px 0;
+      }
+
+      .info-row + .info-row {
+        border-top: 1px solid #eeeeee;
+      }
+
+      .info-icon {
+        font-size: 18px;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+
+      .info-text {
+        font-size: 14px;
+        line-height: 1.5;
+        color: #444444;
+      }
+
+      .info-text a {
+        color: #0b6e2f;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      /* Footer */
+      .footer {
+        text-align: center;
+        padding: 20px 24px 32px;
+        border-top: 1px solid #eeeeee;
+      }
+
+      .footer p {
+        font-size: 12px;
+        color: #999999;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- Hero -->
+      <div class="hero">
+        <img src="bc.png" alt="Ryals Brothers Sanitation LLC" class="logo-img" />
+      </div>
+
+      <!-- Tagline -->
+      <div class="tagline">
+        <p><span class="highlight">We Are Here For You!</span></p>
+      </div>
+
+      <!-- Service Badges -->
+      <div class="services">
+        <span class="badge">Portable Toilets</span>
+        <span class="badge">Septic Pumping</span>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="actions"> 
+        <a class="btn btn-primary" href="tel:7705408327"> <span class="btn-icon">📞</span> Call (770) 540-8327 </a>
+        <a class="btn btn-primary" href="mailto:Hereforyou@Ryalsbrossanitation.com"> <span class="btn-icon">✉️</span> Email Us </a>
+        <a class="btn btn-outline" href="https://maps.google.com/?q=6467+W+County+Line+Rd+Lula+GA+30554" target="_blank" rel="noopener"> <span class="btn-icon">📍</span> Get Directions </a>
+        <a class="btn btn-outline" href="ryalsbrotherssanitation.vcf" download> <span class="btn-icon">💾</span> Save Contact </a>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="info-card">
+        <h2>Contact Info</h2>
+        <div class="info-row">
+          <span class="info-icon">📍</span>
+          <span class="info-text">6467 W County Line Rd<br />Lula, GA 30554</span>
+        </div>
+        <div class="info-row">
+          <span class="info-icon">📞</span>
+          <span class="info-text"><a href="tel:7705408327">(770) 540-8327</a></span>
+        </div>
+        <div class="info-row">
+          <span class="info-icon">✉️</span>
+          <span class="info-text"><a href="mailto:Hereforyou@Ryalsbrossanitation.com">Hereforyou@Ryalsbrossanitation.com</a></span>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>&copy; 2026 Ryals Brothers Sanitation LLC<br />All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
